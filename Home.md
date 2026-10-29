@@ -14,6 +14,8 @@ Your whole kitchen in your pocket: the fridge, freezer, every cabinet and drawer
 - [[Real Product Labels]] – barcode scanning and Nutrition Facts
 - [[People and Live Activity]] – PIN sign-in, who did what, store runs, "at the store", live panel
 - [[Snap a Photo]] – take a picture and let the app figure out what it is
+- [[Prices, Receipts and Reports]] – scan receipts, cheapest store, read dates off packages, the weekly report
+- [[Notifications and Widget]] – notifications when the app is closed, home-screen widget, icon style
 - [[Clyde and Themes]] – Clyde's bowls and treats, holiday themes
 - [[Household Sync]] – share one kitchen across phones
 - [[Android App]] – installing and building the APK
