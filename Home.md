@@ -12,6 +12,9 @@ Your whole kitchen in your pocket: the fridge, freezer, every cabinet and drawer
 - [[Recipes]] – cook now, missing ingredients, online recipes, your own recipes
 - [[Calendar and Gatherings]] – meal plans, holidays, guests, storage for occasions
 - [[Real Product Labels]] – barcode scanning and Nutrition Facts
+- [[People and Live Activity]] – PIN sign-in, who did what, store runs, "at the store", live panel
+- [[Snap a Photo]] – take a picture and let the app figure out what it is
+- [[Clyde and Themes]] – Clyde's bowls and treats, holiday themes
 - [[Household Sync]] – share one kitchen across phones
 - [[Android App]] – installing and building the APK
 - [[Development]] – project layout and how to extend it
