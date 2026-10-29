@@ -1,1 +1,17 @@
-Welcome to the ShelfandStock wiki!
+# Shelf & Stock
+
+Your whole kitchen in your pocket: the fridge, freezer, every cabinet and drawer, the garage, a smart shopping list, recipes that use what you have, and a calendar for meals, gatherings and holidays.
+
+**Open it:** https://shelfandstock.vercel.app · **Android:** see [[Android App]]
+
+## Pages
+- [[Getting Started]] – first launch, the walkthrough and Help mode
+- [[Kitchen and Storage]] – the walk-around kitchen, garage, and renaming your storage
+- [[Dates and Batches]] – Best by / Use by dates, restocking, labeling a shelf
+- [[Shopping List]] – suggestions, checking off, putting groceries away
+- [[Recipes]] – cook now, missing ingredients, online recipes, your own recipes
+- [[Calendar and Gatherings]] – meal plans, holidays, guests, storage for occasions
+- [[Real Product Labels]] – barcode scanning and Nutrition Facts
+- [[Household Sync]] – share one kitchen across phones
+- [[Android App]] – installing and building the APK
+- [[Development]] – project layout and how to extend it
