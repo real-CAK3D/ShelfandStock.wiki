@@ -1,7 +1,7 @@
 # Getting Started
 
 1. **Welcome slides.** Swipe through, then pick **Explore a sample kitchen** to look around with example food, or **Start with an empty kitchen**.
-2. **Walkthrough.** A spotlight tour points out the kitchen, the garage swipe, the **?** button, the **＋** button and each tab. Replay it anytime from **Settings › Replay the walkthrough**.
+2. **Walkthrough.** A spotlight tour points out the kitchen, the garage swipe, the **?** button, the **＋** button and each tab. Replay it anytime from **Settings › Backup & start over › Replay the walkthrough**.
 3. **Help mode.** Tap **?** at the top, then tap anything (a door, button, badge or item) and it explains what it is and how to use it. Tap **Done** to leave Help mode.
 
 ## The five tabs

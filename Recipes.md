@@ -7,4 +7,4 @@
 - **📅 Plan** puts it on the calendar.
 - **🌍 Online** searches TheMealDB. Save any result to your book and it's matched against your kitchen like the built-ins.
 - **📖 All › New recipe** adds your own (one ingredient per line, e.g. `2 lb ground beef`).
-- **Settings › Always-on-hand staples** marks things like salt and oil as always stocked.
+- **Settings › Cooking & staples** marks things like salt and oil as always stocked.

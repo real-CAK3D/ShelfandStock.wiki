@@ -8,7 +8,7 @@ Your whole kitchen in your pocket: the fridge, freezer, every cabinet and drawer
 - [[Getting Started]] – first launch, the walkthrough and Help mode
 - [[Kitchen and Storage]] – the walk-around kitchen, garage, and renaming your storage
 - [[Dates and Batches]] – Best by / Use by dates, restocking, labeling a shelf
-- [[Shopping List]] – suggestions, checking off, putting groceries away
+- [[Shopping List]] – suggestions, checking off, putting groceries away, recalls, in-season produce, which is cheaper
 - [[Recipes]] – cook now, missing ingredients, online recipes, your own recipes
 - [[Calendar and Gatherings]] – meal plans, holidays, guests, storage for occasions
 - [[Real Product Labels]] – barcode scanning and Nutrition Facts

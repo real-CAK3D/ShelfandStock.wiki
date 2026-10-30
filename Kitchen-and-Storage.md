@@ -18,6 +18,6 @@ Door bins run **down each side**. Left door: top / middle (dressings) / bottom (
 Storage that isn't drawn on a wall appears as cards under the kitchen (Holiday Closet, Pantry, and anything you add).
 
 ## Make it yours
-- **Settings › Your storage**: rename any cabinet or shelf, add shelves, delete places, or add new storage (basement shelf, bar cart, camper…).
-- **Settings › Cabinet doors**: painted or wood doors.
-- **Settings › Wood finish**: walnut, oak, cherry, ash or ebony.
+- **Settings › Your storage**: pick a wall (Stove, Sink, Corner, Garage, Other storage), then a cabinet, to rename it or its shelves, add or remove shelves, or delete it. **Add a place** for new storage (basement shelf, bar cart, camper…); it goes under Other storage.
+- **Settings › Look & feel › Cabinet doors**: painted or wood doors.
+- **Settings › Look & feel › Wood finish**: walnut, oak, cherry, ash or ebony.
