@@ -21,3 +21,14 @@ Storage that isn't drawn on a wall appears as cards under the kitchen (Holiday C
 - **Settings › Your storage**: pick a wall (Stove, Sink, Corner, Garage, Other storage), then a cabinet, to rename it or its shelves, add or remove shelves, or delete it. **Add a place** for new storage (basement shelf, bar cart, camper…); it goes under Other storage.
 - **Settings › Look & feel › Cabinet doors**: painted or wood doors.
 - **Settings › Look & feel › Wood finish**: walnut, oak, cherry, ash or ebony.
+
+## The pantry closet
+Swipe right from the stove (or tap **Pantry**) to reach the stand-up pantry closet just left of the fridge. Tap the cherry door to open it. It has five spots, modeled on the real closet:
+
+- **Top Shelf · Bags**: reusable and paper shopping bags
+- **Shelf 2 · Pull-out Tray**
+- **Shelf 3 · Pull-out Tray**: the slow cooker lives here
+- **Shelf 4 · Pull-out Tray**: bulk paper towels
+- **Floor · Pots & Bins**: roasting pan, big pots and storage bins
+
+Rename any shelf in **Settings › Your storage › Pantry**. Swipe right once more for the garage.
