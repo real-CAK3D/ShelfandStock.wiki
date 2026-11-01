@@ -49,3 +49,10 @@ Swipe right past the corner for **Laundry**: the cedar nook right of the island 
 
 ## Cookware, dishes and kitchen gear
 Add pots and pans, baking sheets, pie dishes, utensils, knives, cutting boards, silverware, plates, mugs, Tupperware, the crock pot and seasonal tableware like any grocery. **Add › Kitchen gear** has the common ones; **All cookware & dishes…** lists everything by group (Pots & pans, Bakeware, Utensils & gadgets, Knives & cutting boards, Dishes & silverware, Holiday & seasonal tableware). They land in a sensible spot (pans on the island shelf, utensils and silverware in the utensil drawer, plates and mugs in the mug cabinet, Tupperware under Base R, knives and boards by the knife block, holiday dishes in the holiday closet). Kitchen gear and household supplies never ask for an expiration date, and removing a pan isn't counted as food waste.
+
+## What every item remembers
+Each item keeps **brand**, **kind** (variety or flavor: "Blue Sparkle", "2%"), **size**, the **store** it was bought at, the **price** paid, **who bought it** and when, plus its dates, barcode and where it lives. Every purchase is its own batch with its own store, price and date, so two jugs of milk from different stores stay separate.
+
+These fill in on their own from receipts, barcodes, the store you're at and store runs, and you can edit them on the item. Search finds items by brand, kind, size, store or barcode too.
+
+Each item also shows **look-up buttons** for the stores you buy it at. They open that store's own app or website search, where you see the real aisle and today's price.
