@@ -7,4 +7,5 @@
 - **📅 Plan** puts it on the calendar.
 - **🌍 Online** searches TheMealDB. Save any result to your book and it's matched against your kitchen like the built-ins.
 - **📖 All › New recipe** adds your own (one ingredient per line, e.g. `2 lb ground beef`).
+- **📷 From a photo** (on the Recipes tab, or **📖 Recipe photo** on the shopping list) reads a recipe card, cookbook page or printout: title, servings, time, ingredients and steps. Under the ingredients you can see how each line was read: ✅ you have it, 🛒 need to buy, ❓ not in the food list, 🚰 water from the tap. Fix anything, then save; **Add what I'm missing to the shopping list** puts just the missing things on the list, labeled with the recipe. Fractions like ½ and misreads like `11/2` (for 1 1/2) or `1b` (for lb) are handled.
 - **Settings › Cooking & staples** marks things like salt and oil as always stocked.
