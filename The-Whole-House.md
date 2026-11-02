@@ -1,0 +1,45 @@
+# The Whole House
+
+The home screen has a room picker at the top: **Kitchen · Bathroom · Basement · Garage · Shed**. Each room has its own walls to swipe through, so you never swipe through the whole house to get somewhere. The number under a room is how many things are in it, plus how many boxes hold something (📦).
+
+## Kitchen
+Garage Fridges · Pantry · Stove · Sink · Corner · Laundry, the same as before. The garage fridge and freezers belong to the kitchen and also appear at the end of the garage's right wall.
+
+## Bathroom
+- **Vanity:** the counter (left and right of the sink, the ledge under the mirror), the three mirrored medicine-cabinet doors with five shelves behind each, the open space under the sink, two drawers (bath towels; hand towels and rags), and the towel ring and bar.
+- **Closet:** five shelves (linens, medicine, toiletries, cleaning, paper goods) and the floor.
+
+Medicine and toiletries get expiration dates. Towels are counted like gear. Toilet paper and cleaners get used up and go on the list when low.
+
+## Garage
+- **Left wall:** camping shelves (two), the hanging two-door car-care cabinet (two shelves on each door, oil, fluids and detailing in the middle), then bikes, skis and winter gear.
+- **Bay doors:** the closed two-bay door, with ladders and saw horses in front.
+- **Bench & fridges:** CAK3D's tools, Zayne's tools, painting and carpentry under the bench, the oil drum, then the fridge and freezers.
+
+Tools, camping, fishing, bikes and skis are counted (no dates, nothing gets used up). Motor oil, washer fluid and the like get used up and can go on the list.
+
+## Basement (Home Inventory's shelves)
+The numbered racks, four to a wall. Each rack has a Top, Middle and Bottom shelf and the Floor, and **boxes** sit on the shelves.
+- Tap a rack to open it, then **＋ Box** to add one, or **📦 Pack** to go box after box: photo of the box, photo of the inside, type what's in it (`4 mugs, blender, knives`), next box. Box numbers count up on their own.
+- Tap a box to see both photos and what's in it, name it, add things, **Take it out / Put it back**, move it, change whose it is, or pick its color.
+
+## Shed
+Storage boxes stacked four high: 8 stacks on each side (L1–L32, R1–R32) and 6 at the back (B1–B24), numbered stack by stack from the bottom up. Tap any box to name it and fill it.
+
+## Locks, privacy and asking first
+- **🔒 Lock** a box or a thing and only you change it. Anyone else's change becomes a request to you.
+- **🙈 Private:** others see that the box is there, but not what's in it.
+- For your unlocked things, **Settings › People › Your boxes and things** sets what happens when someone else changes them: *Tell me*, *Ask me first* or *Don't bother me*. Removing them asks you first unless you change that.
+- Taking something out or putting it back never needs anyone's OK.
+- Requests show up as **🙋 Asking for your OK** on the home screen (and as a notification with household sync). Tap **Yes** or **No**; the person who asked sees the answer.
+
+These rules come straight from Home Inventory.
+
+## Finding things
+Search finds boxes by number (`box 12`, `12`, `L5`) or name, and things inside boxes show their box: *Basement · Section 3 › Top Shelf › Box 1*.
+
+## Bringing in Home Inventory
+**Settings › Backup & start over › Bring in Home Inventory**, then type the import code. Its sections become the basement racks (names and photos too), its boxes keep their numbers, photos, owners, locks and privacy, and its people are matched to yours by name (anyone missing is added with PIN 0000). Running it again adds nothing twice.
+
+## Photos
+Box photos live on the phone and, with household sync on, in the household's photo store so every phone sees them. A photo taken offline goes up the next time there's a connection.

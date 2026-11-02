@@ -6,7 +6,8 @@ Your whole kitchen in your pocket: the fridge, freezer, every cabinet and drawer
 
 ## Pages
 - [[Getting Started]] – first launch, the walkthrough and Help mode
-- [[Kitchen and Storage]] – the walk-around kitchen, garage, and renaming your storage
+- [[The Whole House]] – rooms: kitchen, bathroom, basement boxes, garage, shed; locks and asking first; bringing in Home Inventory
+- [[Kitchen and Storage]] – the walk-around kitchen and renaming your storage
 - [[Dates and Batches]] – Best by / Use by dates, restocking, labeling a shelf
 - [[Shopping List]] – suggestions, checking off, putting groceries away, recalls, in-season produce, which is cheaper
 - [[Recipes]] – cook now, missing ingredients, online recipes, your own recipes
