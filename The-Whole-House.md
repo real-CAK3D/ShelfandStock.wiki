@@ -49,6 +49,13 @@ Search finds boxes by number (`box 12`, `12`, `L5`) or name, and things inside b
 - **🔜 Buy soon** (on any item): flags it for the next trip. Buying it clears the flag.
 - **Aisles:** tap *Find the aisle* on a list line. In the Android app the store's site opens inside the app, and if the page lists an aisle, a button for it appears at the bottom; tap it to save. You can also type the aisle in. It's remembered for that item at that store. Stores may block this or not list an aisle.
 
+- **Sections:** tap *Add an aisle or section* on a list line and pick Dairy, Frozen and so on, or type your own. Lines sort by aisle number, then by section.
+
+## Online carts
+Stores don't let other apps read or fill a cart, so these work around that.
+- **🛒 List from a cart:** choose screenshots of your Hannaford or Walmart cart, or paste a list. Check what was read, then add it to your list. Overlapping screenshots only count each thing once.
+- **📤 Fill a pickup cart:** pick the store, then tap each thing to open it in the store's app or site, add it to your cart there, and come back for the next. Ones you've opened get a ✅.
+
 ## Out shopping
 **Start shopping (full screen)** on the list makes the whole phone your list: big lines, tap one to cross it off, tap again to undo. Crossed-off things sink to the bottom, and the screen stays on while the list is up. Tapping a line crosses it off on the normal list too.
 
