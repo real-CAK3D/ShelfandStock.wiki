@@ -41,5 +41,16 @@ Search finds boxes by number (`box 12`, `12`, `L5`) or name, and things inside b
 ## Bringing in Home Inventory
 **Settings › Backup & start over › Bring in Home Inventory**, then type the import code. Its sections become the basement racks (names and photos too), its boxes keep their numbers, photos, owners, locks and privacy, and its people are matched to yours by name (anyone missing is added with PIN 0000). Running it again adds nothing twice.
 
+## Buying things
+- **The list's search box** shows what your house has had, about 1,100 everyday items, and real products online. Whatever you typed can always be added as it is.
+- **If it's not there:** tap *If it's not there…* on a list line to name substitutes. They come back every time that item is on the list. In the store, tap **Got this** and the line becomes what you really bought.
+- **Low at or below** (Edit item): the amount that counts as low. Leave it blank for no alert. `.5`, `0.5` and `½` all work.
+- **Check every (days)** (Edit item): the item shows under **Time to check** on the list that many days after you last bought it or said it's still good. Tap **Buy** or **Still good**.
+- **🔜 Buy soon** (on any item): flags it for the next trip. Buying it clears the flag.
+- **Aisles:** tap *Find the aisle* on a list line to open that store's own search, then save the aisle you find. It's remembered for that item at that store.
+
+## Adding a receipt
+**🧾 Add a receipt** on the home screen or the list. Take as many pictures as you need, of several receipts or the parts of a long one; lines repeated where photos overlap only count once. Then each thing comes up one at a time: fix anything wrong, then **Yes, add it** or **Skip it**. **Back** takes the last one out again, and stopping halfway keeps what you already said yes to.
+
 ## Photos
 Box photos live on the phone and, with household sync on, in the household's photo store so every phone sees them. A photo taken offline goes up the next time there's a connection.
