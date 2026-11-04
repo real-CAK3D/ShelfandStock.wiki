@@ -47,7 +47,12 @@ Search finds boxes by number (`box 12`, `12`, `L5`) or name, and things inside b
 - **Low at or below** (Edit item): the amount that counts as low. Leave it blank for no alert. `.5`, `0.5` and `½` all work.
 - **Check every (days)** (Edit item): the item shows under **Time to check** on the list that many days after you last bought it or said it's still good. Tap **Buy** or **Still good**.
 - **🔜 Buy soon** (on any item): flags it for the next trip. Buying it clears the flag.
-- **Aisles:** tap *Find the aisle* on a list line to open that store's own search, then save the aisle you find. It's remembered for that item at that store.
+- **Aisles:** tap *Find the aisle* on a list line. In the Android app the store's site opens inside the app, and if the page lists an aisle, a button for it appears at the bottom; tap it to save. You can also type the aisle in. It's remembered for that item at that store. Stores may block this or not list an aisle.
+
+## Out shopping
+**Start shopping (full screen)** on the list makes the whole phone your list: big lines, tap one to cross it off, tap again to undo. Crossed-off things sink to the bottom, and the screen stays on while the list is up. Tapping a line crosses it off on the normal list too.
+
+Anything someone else adds during your trip jumps to the top in **red and pulsing**. Your phone chimes and buzzes, even with the app closed: while you're shopping it checks about every 20 seconds and shows a "You're shopping" notification. Tap **Done shopping** to stop and put things away. Turn the sound and buzz off in **Settings › Notifications**. Both phones need household sync, and the person shopping needs notifications allowed.
 
 ## Adding a receipt
 **🧾 Add a receipt** on the home screen or the list. Take as many pictures as you need, of several receipts or the parts of a long one; lines repeated where photos overlap only count once. Then each thing comes up one at a time: fix anything wrong, then **Yes, add it** or **Skip it**. **Back** takes the last one out again, and stopping halfway keeps what you already said yes to.
