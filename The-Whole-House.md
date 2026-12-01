@@ -51,6 +51,19 @@ Search finds boxes by number (`box 12`, `12`, `L5`) or name, and things inside b
 
 - **Sections:** tap *Add an aisle or section* on a list line and pick Dairy, Frozen and so on, or type your own. Lines sort by aisle number, then by section.
 
+## Pull now, Pull later, Stock
+Every thing has a grab order, colored on its shelf tile and in Stock:
+- 🟢 **Pull now:** what you grab first. Things that are opened, going bad soon, or used 4 or more times in the last month count as Pull now wherever they sit.
+- 🟡 **Pull later:** the next one up, like the second box of mac and cheese.
+- 🟣 **Stock:** the rest, put away in back or up top.
+
+Open a thing and tap **Put some away** to send some of it to Pull later or Stock on another shelf; 2 stay in reach unless you change it. The thing then lists every spot it's in and the total, and **Bring 1 here** moves one forward. When the Pull now spot runs out, the app offers to pull the next one from where it's stored. Restocking asks where the new ones go and picks Stock if some is already stored there. Low stock and the shopping list count all the spots together. In **Stock**, set Group to **Grab order** to see everything as Pull now, Pull later and Stock.
+
+## The label
+Open a thing and tap **Add label photos** (or **Edit label**). Take the front, the Nutrition Facts and the ingredients. Each photo opens with four dots on its corners: drag them onto the edges of the package and tap **Flatten it** to square it up, or **Use as is** for bags and jars. The Nutrition Facts and ingredients are read and filled in, along with what it contains (milk, wheat and so on). Check the numbers, fix any it got wrong, and save. The photos sync to every phone in the household. Products with a barcode in Open Food Facts already show its label; your own photos and numbers replace it.
+
+Changing an item's photo in **Edit** also opens the flattening step.
+
 ## Online carts
 Stores don't let other apps read or fill a cart, so these work around that.
 - **🛒 List from a cart:** choose screenshots of your Hannaford or Walmart cart, or paste a list. Check what was read, then add it to your list. Overlapping screenshots only count each thing once.
