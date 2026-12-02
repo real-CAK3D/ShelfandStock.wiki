@@ -59,6 +59,21 @@ Every thing has a grab order, colored on its shelf tile and in Stock:
 
 Open a thing and tap **Put some away** to send some of it to Pull later or Stock on another shelf; 2 stay in reach unless you change it. The thing then lists every spot it's in and the total, and **Bring 1 here** moves one forward. When the Pull now spot runs out, the app offers to pull the next one from where it's stored. Restocking asks where the new ones go and picks Stock if some is already stored there. Low stock and the shopping list count all the spots together. In **Stock**, set Group to **Grab order** to see everything as Pull now, Pull later and Stock.
 
+**Taking the last one out of stock puts it on the list.** When you bring the last one forward from Pull later or Stock (from the "Pull" prompt, **Bring 1 here**, or the Restock run), the thing goes on the shopping list by itself with the reason *Last one from stock*.
+
+## Restock run
+When a Pull now spot is empty but more is put away, the home screen shows **📦 Restock run**. It lists each thing with where to take it from and where it goes. Bring it over, tap **Done**, and one moves to Pull now.
+
+## Sweat Shop
+**🧵 Sweat Shop** on the home screen walks through everything that needs a look, one thing at a time, most urgent first:
+- anything flagged to check (a date that was hard to read, a count that's a guess)
+- past its printed date
+- at 0 with none put away
+- the same thing in two spots that aren't linked
+- food with no real date, no picture, or no nutrition label
+
+Each card has the count, the date, notes and quick fixes (add a picture, label photos, put it on the list, link the spots, edit everything). Then **Save & next**, **👍 It's right** (it won't ask about that again), **🗑️ Toss it**, or **Skip**.
+
 ## The label
 Open a thing and tap **Add label photos** (or **Edit label**). Take the front, the Nutrition Facts and the ingredients. Each photo opens with four dots on its corners: drag them onto the edges of the package and tap **Flatten it** to square it up, or **Use as is** for bags and jars. The Nutrition Facts and ingredients are read and filled in, along with what it contains (milk, wheat and so on). Check the numbers, fix any it got wrong, and save. The photos sync to every phone in the household. Products with a barcode in Open Food Facts already show its label; your own photos and numbers replace it.
 
@@ -78,4 +93,4 @@ Anything someone else adds during your trip jumps to the top in **red and pulsin
 **🧾 Add a receipt** on the home screen or the list. Take as many pictures as you need, of several receipts or the parts of a long one; lines repeated where photos overlap only count once. Then each thing comes up one at a time: fix anything wrong, then **Yes, add it** or **Skip it**. **Back** takes the last one out again, and stopping halfway keeps what you already said yes to.
 
 ## Photos
-Box photos live on the phone and, with household sync on, in the household's photo store so every phone sees them. A photo taken offline goes up the next time there's a connection.
+Item pictures, label photos and box photos live on the phone and, with household sync on, in the household's photo store so every phone sees them. A photo taken offline goes up the next time there's a connection.
